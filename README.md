@@ -31,9 +31,6 @@ Where a problem says "any order is fine", your output may differ in order from t
 | 15 | [Multithreading](15-multithreading) | Threads, synchronization, executors |
 | 16 | [File Handling](16-file-handling) | Reading and writing files, NIO |
 
-## Suggested order
-`01 → 02 → 03 → 04 → 05 → 06 → 08 → 07 → 09 → 10 → 11 → 12 → 13 → 14 → 15 → 16`
-
 ## Difficulty tags
 `Easy` · `Medium` · `Hard`
 
